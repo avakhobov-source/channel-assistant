@@ -66,7 +66,7 @@ def fit(s, n):
 def post_tip(tg, st):
     tips = load('tips.json')
     t = tips[pick_unseen(tips, st['sent_tips'])]
-    text = '🔧 Совет Мухи\n\n%s %s\n%s\n\n🎮 Ещё 300 советов и викторина в «Автомастерской»:\n%s\n\n#советы #водителю' % (t['emoji'], t['title'], t['text'], GARAGE)
+    text = '🔧 Совет Тимы\n\n%s %s\n%s\n\n🎮 Ещё 300 советов и викторина в «Автомастерской»:\n%s\n\n#советы #водителю' % (t['emoji'], t['title'], t['text'], GARAGE)
     tg.call('sendMessage', {'chat_id': tg.chat, 'text': text})
     return 'tip'
 
