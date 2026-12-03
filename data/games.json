@@ -1,0 +1,84 @@
+[
+ {
+  "id": "znayka",
+  "emoji": "🚗",
+  "name": "Автознайка",
+  "desc": "угадай машину",
+  "section": "👶 ДЕТЯМ",
+  "url": "https://t.me/auto_znayka_game_bot/Znayka",
+  "status": "live"
+ },
+ {
+  "id": "molniya",
+  "emoji": "🏎",
+  "name": "Молния",
+  "desc": "гонка с машинкой",
+  "section": "👶 ДЕТЯМ",
+  "url": "https://t.me/molniya_car_bot/Molniya",
+  "status": "live"
+ },
+ {
+  "id": "kitchen",
+  "emoji": "🍜",
+  "name": "Вкусная кухня",
+  "desc": "готовь корейские и японские блюда, открывай своё кафе",
+  "section": "👶 ДЕТЯМ",
+  "url": "https://t.me/tasty_kitchen_game_bot/Kitchen",
+  "status": "live"
+ },
+ {
+  "id": "shukur",
+  "emoji": "🔧",
+  "name": "Автомастерская у Шукура",
+  "desc": "чини машины, собирай свою с нуля, проходи викторину",
+  "section": "👨‍👩‍👧 ВСЕЙ СЕМЬЁЙ",
+  "url": "https://t.me/shukur_garage_game_bot/Garage",
+  "status": "live",
+  "tip_link": true
+ },
+ {
+  "id": "banana",
+  "emoji": "🍌",
+  "name": "Бананчик",
+  "desc": "лови бананы, дуэли с друзьями",
+  "section": "👨‍👩‍👧 ВСЕЙ СЕМЬЁЙ",
+  "url": "https://t.me/banana_man_game_bot/Banana",
+  "status": "live"
+ },
+ {
+  "id": "merge",
+  "emoji": "🌟",
+  "name": "Звёздный сплав",
+  "desc": "слияние шаров",
+  "section": "🧩 ГОЛОВОЛОМКИ",
+  "url": "https://t.me/star_merge_game_bot/Merge",
+  "status": "live"
+ },
+ {
+  "id": "penguins",
+  "emoji": "🐧",
+  "name": "Ледяной кубок",
+  "desc": "пингвины Пик и Лёля, играйте вдвоём",
+  "section": "💑 ДЛЯ ПАР",
+  "url": "https://t.me/ice_cup_game_bot/Cup",
+  "status": "live"
+ },
+ {
+  "id": "kubik",
+  "emoji": "🧊",
+  "name": "Кубик-Мастер",
+  "desc": "собери кубик, крути пальцем",
+  "section": "🧩 ГОЛОВОЛОМКИ",
+  "url": "",
+  "status": "soon"
+ },
+ {
+  "id": "chisto",
+  "emoji": "🚿",
+  "name": "Чистомойка",
+  "desc": "мой машины после событий",
+  "section": "👶 ДЕТЯМ",
+  "url": "",
+  "status": "soon"
+ }
+]
